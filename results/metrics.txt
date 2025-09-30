@@ -1,0 +1,6 @@
+Key Market Metrics Comparison
+=============================
+
+           price_volatility  total_welfare  fairness_gini
+baseline             4.2793         0.0000         0.0000
+congested           18.0077     25043.5252         0.7260

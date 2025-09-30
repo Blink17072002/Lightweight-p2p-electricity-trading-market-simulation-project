@@ -1,0 +1,12 @@
+Top 10 Node-Hour Combinations by Total Quantity
+================================================
+Node 2.0, Hour 0.0: Qty=46.68, AvgPrice=46.79, Trades=11
+Node 2.0, Hour 1.0: Qty=40.03, AvgPrice=46.79, Trades=11
+Node 2.0, Hour 17.0: Qty=39.72, AvgPrice=46.79, Trades=11
+Node 2.0, Hour 2.0: Qty=37.60, AvgPrice=46.79, Trades=11
+Node 2.0, Hour 8.0: Qty=36.70, AvgPrice=46.79, Trades=11
+Node 2.0, Hour 23.0: Qty=36.34, AvgPrice=46.79, Trades=11
+Node 2.0, Hour 3.0: Qty=36.14, AvgPrice=46.79, Trades=11
+Node 2.0, Hour 4.0: Qty=33.28, AvgPrice=46.79, Trades=11
+Node 2.0, Hour 22.0: Qty=32.76, AvgPrice=46.79, Trades=11
+Node 2.0, Hour 16.0: Qty=28.20, AvgPrice=46.79, Trades=11

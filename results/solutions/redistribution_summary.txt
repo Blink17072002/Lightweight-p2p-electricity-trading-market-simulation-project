@@ -1,0 +1,10 @@
+Rent Redistribution (Congested Scenario)
+=======================================
+τ (tax-free threshold found):       20.0
+Desired loser uplift γ:            10.0
+Effective γ paid:                  10.00
+Progressivity exponent p:          4.0
+Big gainers taxed:                 384
+Small gainers (rebated):           216
+Losers:                            600
+Gini after redistribution:         0.3727
